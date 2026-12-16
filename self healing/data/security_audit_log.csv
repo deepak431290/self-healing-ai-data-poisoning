@@ -1,0 +1,2 @@
+timestamp,status,incoming_rows,quarantined_rows,accuracy_before_heal,accuracy_after_heal
+2026-12-16 19:43:59,CLEAN_BATCH_ACCEPTED,150,0,95.61,95.61
